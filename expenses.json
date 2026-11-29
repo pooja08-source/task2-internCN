@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "amount": 250.0,
+        "category": "Food",
+        "description": "Lunch",
+        "date": "2026-11-29"
+    },
+    {
+        "id": 2,
+        "amount": 150.0,
+        "category": "Travel",
+        "description": "Bus",
+        "date": "2026-11-28"
+    },
+    {
+        "id": 3,
+        "amount": 300.0,
+        "category": "Food",
+        "description": "Dinner",
+        "date": "2026-11-15"
+    }
+]
